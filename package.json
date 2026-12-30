@@ -1,0 +1,42 @@
+{
+  "name": "@yuhiri/lxgw-wenkai-webfont",
+  "version": "1.530.0",
+  "description": "Unofficial full WOFF2 web fonts for LXGW WenKai Regular and Medium",
+  "license": "OFL-1.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yuhiri/lxgw-wenkai-webfont.git"
+  },
+  "files": [
+    "dist/Regular.woff2",
+    "dist/Medium.woff2",
+    "source.json",
+    "OFL.txt"
+  ],
+  "exports": {
+    "./Regular.woff2": "./dist/Regular.woff2",
+    "./Medium.woff2": "./dist/Medium.woff2"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "verify": "node scripts/verify.js",
+    "prepack": "node scripts/verify.js"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.31.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.31.0",
+  "type": "module",
+  "devDependencies": {
+    "fontkitten": "^1.0.3",
+    "wawoff2": "^2.0.1"
+  }
+}
