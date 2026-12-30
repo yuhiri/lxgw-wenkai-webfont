@@ -1,5 +1,7 @@
 # @yuhiri/lxgw-wenkai-webfont
 
+[![npm 版本](https://img.shields.io/npm/v/@yuhiri/lxgw-wenkai-webfont?logo=npm)](https://www.npmjs.com/package/@yuhiri/lxgw-wenkai-webfont)
+
 [霞鹜文楷](https://github.com/lxgw/LxgwWenKai) 的非官方完整 WOFF2 字体包，仅供网页使用。
 保留 Regular（400）和 Medium（500），不做子集化，不附带 CSS 或运行时依赖。
 
